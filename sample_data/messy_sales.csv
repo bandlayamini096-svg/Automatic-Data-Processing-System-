@@ -1,0 +1,8 @@
+id,date,category,amount
+A100,2026-12-28, sales ,125.50
+A101,2026-12-29,Marketing,not-a-number
+A102,not-a-date,Support,80
+A100,2026-12-30,Sales,200.00
+A103,2026-12-30,,45.25
+A104,,Operations,90.00
+,2026-12-30,Sales,30.00

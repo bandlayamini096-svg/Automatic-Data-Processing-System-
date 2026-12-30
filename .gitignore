@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/adp.db
+processed/*.csv
+rejected/*.csv
+reports/*.md
